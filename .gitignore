@@ -1,0 +1,17 @@
+# Build outputs
+CleanDesk.exe
+*.exe
+*.pdb
+dist/
+build/
+
+# User runtime configuration & temporary files
+CleanDesk.ini
+*.log
+_probe*.txt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
